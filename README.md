@@ -170,3 +170,6 @@ Future improvements could include:
 This project demonstrates an image-based deep learning approach for network anomaly detection using a CNN Autoencoder. By learning normal network traffic and identifying samples with high reconstruction error, the system can detect potentially unseen attack behavior.
 
 The project combines **deep learning, cybersecurity, anomaly detection, and explainable AI** to provide a practical experimental framework for zero-day-style attack detection.
+
+## Project Links
+https://colab.research.google.com/drive/1EYrmRH2C3O_-N3EQAokqUbXzRi8lztw8?authuser=1
